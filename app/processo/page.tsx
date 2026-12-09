@@ -1,5 +1,6 @@
 import { ContentPage } from "@/components/ContentPage";
 import { Process } from "@/components/Process";
+import Image from "next/image";
 
 export default function ProcessPage() {
   return (
@@ -7,6 +8,18 @@ export default function ProcessPage() {
       kicker="Como funciona"
       title="Um caminho colaborativo, da escuta à verificação dos ajustes."
       description="A equipe reúne informações, conversa com a organização e com as pessoas envolvidas, planeja adaptações e verifica se elas atendem às necessidades identificadas."
+      visual={
+        <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
+          <Image
+            src="/processo-colaborativo.svg"
+            alt="Ilustração das etapas do processo: ouvir, conversar, planejar e verificar."
+            fill
+            priority
+            sizes="(min-width: 1024px) 45vw, 100vw"
+            className="object-cover"
+          />
+        </div>
+      }
     >
       <Process />
       <section className="px-5 pb-16">

@@ -20,7 +20,6 @@ export function Header() {
           </span>
         </Link>
         <nav className={s.nav} aria-label="Navegação principal">
-          <Link href="/certificacao" className={s.navLink}>Avaliação</Link>
           <Link href="/criterios" className={s.navLink}>Critérios</Link>
           <Link href="/processo" className={s.navLink}>Como funciona</Link>
           <Link href="/empresas" className={s.navLink}>Perfis de empresas</Link>
@@ -43,7 +42,6 @@ export function Header() {
       </div>
       {isMenuOpen && (
         <nav id="mobile-navigation" className={s.mobileNav} aria-label="Navegação mobile">
-          <Link href="/certificacao" className={s.mobileNavLink} onClick={() => setIsMenuOpen(false)}>Avaliação</Link>
           <Link href="/criterios" className={s.mobileNavLink} onClick={() => setIsMenuOpen(false)}>Critérios</Link>
           <Link href="/processo" className={s.mobileNavLink} onClick={() => setIsMenuOpen(false)}>Como funciona</Link>
           <Link href="/empresas" className={s.mobileNavLink} onClick={() => setIsMenuOpen(false)}>Perfis de empresas</Link>

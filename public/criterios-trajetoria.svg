@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="630" viewBox="0 0 840 630" fill="none">
+  <rect width="840" height="630" fill="#E9EFE8"/>
+  <circle cx="744" cy="112" r="118" fill="#D9E4D7"/>
+  <circle cx="93" cy="562" r="132" fill="#D8E2D6"/>
+  <rect x="57" y="50" width="726" height="530" rx="34" fill="#F8FAF6"/>
+
+  <text x="104" y="124" fill="#18314F" font-family="Arial, sans-serif" font-size="30" font-weight="700">Uma jornada de trabalho</text>
+  <text x="104" y="157" fill="#52616E" font-family="Arial, sans-serif" font-size="17">Apoio e oportunidades do início ao crescimento</text>
+
+  <path d="M244 333H325M514 333H595" stroke="#A5B47A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M313 323L325 333L313 343M583 323L595 333L583 343" stroke="#71811A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="94" y="205" width="190" height="270" rx="24" fill="#F0F4E9"/>
+  <circle cx="189" cy="285" r="48" fill="#E2EBA7"/>
+  <path d="M164 277H214V309H164V277Z" stroke="#18314F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M176 277V268C176 264.686 178.686 262 182 262H196C199.314 262 202 264.686 202 268V277M164 290H214M184 288V294H194V288" stroke="#18314F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="189" y="374" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="21" font-weight="700">Seleção</text>
+  <text x="189" y="405" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Uma entrada acessível</text>
+
+  <rect x="325" y="205" width="190" height="270" rx="24" fill="#EDF3F5"/>
+  <circle cx="420" cy="285" r="48" fill="#D7E8EE"/>
+  <path d="M390 265C390 260.582 393.582 257 398 257H442C446.418 257 450 260.582 450 265V294C450 298.418 446.418 302 442 302H415L400 313V302H398C393.582 302 390 298.418 390 294V265Z" stroke="#18314F" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M405 279H435M405 289H427" stroke="#18314F" stroke-width="4" stroke-linecap="round"/>
+  <text x="420" y="374" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="21" font-weight="700">Dia a dia</text>
+  <text x="420" y="405" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Apoios no trabalho</text>
+
+  <rect x="556" y="205" width="190" height="270" rx="24" fill="#F8F0E6"/>
+  <circle cx="651" cy="285" r="48" fill="#F3DFBF"/>
+  <path d="M627 309V292L640 279L651 288L672 265M661 265H672V276" stroke="#18314F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M627 309H676" stroke="#18314F" stroke-width="4" stroke-linecap="round"/>
+  <text x="651" y="374" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="21" font-weight="700">Crescimento</text>
+  <text x="651" y="405" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Oportunidades na carreira</text>
+
+  <rect x="104" y="510" width="632" height="2" rx="1" fill="#E4EAE2"/>
+  <circle cx="420" cy="511" r="7" fill="#71811A"/>
+</svg>

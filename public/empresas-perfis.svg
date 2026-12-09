@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="630" viewBox="0 0 840 630" fill="none">
+  <rect width="840" height="630" fill="#E9EFE8"/>
+  <circle cx="744" cy="112" r="118" fill="#D9E4D7"/>
+  <circle cx="93" cy="562" r="132" fill="#D8E2D6"/>
+  <rect x="57" y="50" width="726" height="530" rx="34" fill="#F8FAF6"/>
+
+  <text x="104" y="124" fill="#18314F" font-family="Arial, sans-serif" font-size="30" font-weight="700">Conheça os perfis das empresas</text>
+  <text x="104" y="157" fill="#52616E" font-family="Arial, sans-serif" font-size="17">Informações para comparar condições de trabalho</text>
+
+  <rect x="113" y="205" width="435" height="296" rx="24" fill="white" stroke="#E3E9E1" stroke-width="2"/>
+  <rect x="143" y="235" width="74" height="74" rx="20" fill="#E2EBA7"/>
+  <path d="M160 300V269L180 255L200 269V300M168 300V281H192V300M174 271H178M184 271H188" stroke="#18314F" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="237" y="267" fill="#18314F" font-family="Arial, sans-serif" font-size="21" font-weight="700">Perfil da organização</text>
+  <text x="237" y="294" fill="#71811A" font-family="Arial, sans-serif" font-size="14" font-weight="700">RESULTADOS PÚBLICOS</text>
+
+  <rect x="143" y="333" width="375" height="1" fill="#E6EBE4"/>
+  <circle cx="162" cy="370" r="12" fill="#E2EBA7"/>
+  <path d="M157 370L161 374L168 366" stroke="#18314F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="188" y="376" fill="#18314F" font-family="Arial, sans-serif" font-size="17" font-weight="600">Seleção</text>
+  <text x="478" y="376" text-anchor="end" fill="#52616E" font-family="Arial, sans-serif" font-size="14">Acessibilidade</text>
+
+  <rect x="143" y="397" width="375" height="1" fill="#E6EBE4"/>
+  <circle cx="162" cy="433" r="12" fill="#D7E8EE"/>
+  <path d="M157 433L161 437L168 429" stroke="#18314F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="188" y="439" fill="#18314F" font-family="Arial, sans-serif" font-size="17" font-weight="600">Dia a dia</text>
+  <text x="478" y="439" text-anchor="end" fill="#52616E" font-family="Arial, sans-serif" font-size="14">Apoios</text>
+
+  <rect x="143" y="461" width="375" height="1" fill="#E6EBE4"/>
+  <circle cx="162" cy="478" r="12" fill="#F3DFBF"/>
+  <path d="M157 478L161 482L168 474" stroke="#18314F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="188" y="484" fill="#18314F" font-family="Arial, sans-serif" font-size="17" font-weight="600">Desenvolvimento</text>
+  <text x="478" y="484" text-anchor="end" fill="#52616E" font-family="Arial, sans-serif" font-size="14">Oportunidades</text>
+
+  <circle cx="629" cy="344" r="72" fill="#E2EBA7"/>
+  <circle cx="621" cy="336" r="30" stroke="#18314F" stroke-width="7"/>
+  <path d="M643 358L670 385" stroke="#18314F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M607 336H635M621 322V350" stroke="#71811A" stroke-width="4" stroke-linecap="round"/>
+  <rect x="578" y="442" width="102" height="34" rx="17" fill="#18314F"/>
+  <text x="629" y="464" text-anchor="middle" fill="white" font-family="Arial, sans-serif" font-size="14" font-weight="600">Compare</text>
+</svg>
