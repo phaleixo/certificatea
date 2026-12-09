@@ -13,19 +13,19 @@ const nextSteps = [
     icon: MessageCircle,
     title: "Converse com a equipe",
     description:
-      "Entre em contato para compartilhar o contexto da sua organização e tirar dúvidas sobre a certificação.",
+      "Compartilhe as ações de diversidade e inclusão já realizadas e os objetivos que deseja alcançar.",
   },
   {
     icon: ClipboardCheck,
     title: "Prepare as informações",
     description:
-      "Reúna informações sobre políticas, processos de contratação e práticas de apoio às equipes.",
+      "Mapeie práticas de seleção, apoios no cotidiano e oportunidades de desenvolvimento profissional.",
   },
   {
     icon: SearchCheck,
     title: "Inicie o diagnóstico",
     description:
-      "A avaliação começa com uma análise das práticas atuais e dos pontos que podem ser aprimorados.",
+      "Em uma conversa, a equipe apresenta a proposta e ajusta com a organização um possível plano de trabalho.",
   },
 ];
 
@@ -33,8 +33,8 @@ export default function AssessmentPage() {
   return (
     <ContentPage
       kicker="Solicitar avaliação"
-      title="Dê o primeiro passo para uma cultura mais neuroinclusiva."
-      description="Conheça as etapas iniciais e saiba como conversar com a equipe NeuroCert sobre a avaliação da sua organização."
+      title="Planeje uma avaliação adequada à realidade da sua organização."
+      description="Converse com a equipe CertificaTEA sobre as práticas de diversidade e inclusão já existentes, os objetivos da organização e a possibilidade de um projeto de avaliação."
     >
       <section className="px-5 py-14 sm:py-20">
         <div className="mx-auto grid max-w-[1180px] gap-5 md:grid-cols-3">
@@ -54,11 +54,11 @@ export default function AssessmentPage() {
         </div>
         <div className="mx-auto mt-8 max-w-[1180px] rounded-2xl bg-[#10263e] p-8 text-white sm:p-10">
           <h2 className="text-2xl font-semibold tracking-tight">
-            Quer conhecer os critérios antes de começar?
+            Quer conhecer os critérios propostos?
           </h2>
           <p className="mt-3 max-w-2xl leading-7 text-slate-300">
-            Consulte as dimensões avaliadas e entenda como a certificação
-            considera as práticas e a experiência dos profissionais.
+            Consulte as dimensões previstas e entenda como a avaliação
+            considera as práticas e a experiência de profissionais autistas.
           </p>
           <Link
             href="/criterios"

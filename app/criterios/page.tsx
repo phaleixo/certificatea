@@ -6,8 +6,8 @@ export default function CriteriaPage() {
   return (
     <ContentPage
       kicker="Critérios de avaliação"
-      title="Uma avaliação que considera a experiência de trabalho por inteiro."
-      description="Analisamos políticas, práticas e experiências em diferentes dimensões para identificar avanços e oportunidades de melhoria."
+      title="Critérios conectados à experiência de trabalho por inteiro."
+      description="A avaliação considera as condições de seleção, os apoios no dia a dia e as oportunidades de permanência e crescimento, incluindo a experiência das pessoas envolvidas."
     >
       <Criteria />
       <Process />

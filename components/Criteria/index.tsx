@@ -3,10 +3,10 @@ import Link from "next/link";
 import { criteriaStyles as s } from "./style";
 
 const criteria = [
-  { icon: Users, title: "Cultura e liderança", text: "Ambiente seguro, políticas claras e lideranças preparadas para acolher diferentes formas de trabalhar." },
-  { icon: Accessibility, title: "Acessibilidade", text: "Comunicação clara, adaptações físicas e digitais e processos transparentes para todos." },
-  { icon: BriefcaseBusiness, title: "Contratação inclusiva", text: "Etapas acessíveis, critérios objetivos e oportunidades reais de desenvolvimento profissional." },
-  { icon: HeartHandshake, title: "Apoio e permanência", text: "Mentoria, ajustes individualizados e cuidado contínuo para que talentos possam permanecer e crescer." },
+  { icon: BriefcaseBusiness, title: "Seleção", text: "Informações sobre etapas acessíveis, comunicação durante o processo e ajustes disponíveis em entrevistas." },
+  { icon: Accessibility, title: "Dia a dia de trabalho", text: "Apoios, adaptações e formas de comunicação oferecidos para realizar as atividades." },
+  { icon: Users, title: "Comunicação e liderança", text: "Expectativas explícitas, orientações combinadas e espaço para perguntas e sugestões." },
+  { icon: HeartHandshake, title: "Desenvolvimento profissional", text: "Práticas de permanência, acesso a oportunidades e critérios de crescimento na carreira." },
 ];
 
 export function Criteria() {
@@ -16,9 +16,9 @@ export function Criteria() {
         <div className={s.heading}>
           <div>
             <p className={s.kicker}>O que avaliamos</p>
-            <h2 className={s.title}>Excelência baseada em práticas reais</h2>
+            <h2 className={s.title}>Condições de trabalho que podem ser comparadas</h2>
           </div>
-          <p className={s.intro}>Uma análise completa que combina políticas internas, resultados práticos e a experiência de profissionais autistas no ambiente de trabalho.</p>
+          <p className={s.intro}>A avaliação pretende mostrar como as práticas de inclusão chegam ao cotidiano, da seleção à permanência e ao desenvolvimento profissional.</p>
         </div>
         <div className={s.grid}>
           {criteria.map(({ icon: Icon, title, text }) => (

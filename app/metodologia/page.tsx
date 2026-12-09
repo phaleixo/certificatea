@@ -32,8 +32,8 @@ export default function MethodologyPage() {
   return (
     <ContentPage
       kicker="Metodologia"
-      title="Uma análise estruturada de práticas e experiências."
-      description="A metodologia organiza a avaliação em dimensões complementares para reconhecer avanços e orientar melhorias de forma contínua."
+      title="Uma avaliação orientada pelo que acontece no cotidiano."
+      description="A proposta combina informações da organização, escuta das pessoas envolvidas e verificação das adaptações para identificar barreiras e orientar mudanças."
     >
       <section className="px-5 py-14 sm:py-20">
         <div className="mx-auto grid max-w-[1180px] gap-5 md:grid-cols-3">

@@ -16,8 +16,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "NeuroCert | Certificação de empresas inclusivas",
-  description: "Avaliação de ambientes corporativos para inclusão, acolhimento e permanência de profissionais autistas.",
+  title: "CertificaTEA | Inclusão de pessoas autistas no trabalho",
+  description: "Compare práticas de inclusão e apoios oferecidos por empresas na seleção, no dia a dia e no desenvolvimento profissional de pessoas autistas.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

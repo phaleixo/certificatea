@@ -31,9 +31,9 @@ const commitments = [
 export default function AboutPage() {
   return (
     <ContentPage
-      kicker="Sobre a NeuroCert"
-      title="Mais acessibilidade e pertencimento no ambiente de trabalho."
-      description="A NeuroCert reconhece organizações que avaliam e desenvolvem práticas para acolher, incluir e apoiar profissionais autistas."
+      kicker="Sobre o CertificaTEA"
+      title="Inclusão no trabalho com condições que possam ser compreendidas e comparadas."
+      description="O CertificaTEA é uma proposta para tornar mensuráveis as práticas de inclusão de pessoas autistas e apoiar decisões de profissionais e organizações."
     >
       <section className="px-5 py-14 sm:py-20">
         <div className="mx-auto grid max-w-[1180px] gap-5 md:grid-cols-3">

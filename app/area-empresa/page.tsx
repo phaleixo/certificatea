@@ -13,8 +13,8 @@ export default function CompanyAreaPage() {
   return (
     <ContentPage
       kicker="Área da empresa"
-      title="Acompanhe sua jornada de certificação."
-      description="A área da empresa será o espaço para acompanhar as etapas, os documentos e as recomendações da avaliação."
+      title="Um espaço para acompanhar a avaliação e as ações combinadas."
+      description="A plataforma está em planejamento. A proposta é reunir os resultados da avaliação, os apoios descritos e o cronograma de adaptações de cada organização."
     >
       <section className="px-5 py-14 sm:py-20">
         <div className="mx-auto grid max-w-[900px] gap-8 md:grid-cols-[1.2fr_.8fr]">
@@ -27,8 +27,9 @@ export default function CompanyAreaPage() {
                 Portal em preparação
               </CardTitle>
               <CardDescription className="text-base leading-7">
-                O acesso ao portal ainda não está disponível. Estamos preparando
-                esta área para apoiar empresas durante o processo de avaliação.
+                O acesso à plataforma ainda não está disponível. As
+                funcionalidades serão priorizadas após o teste dos perfis e a
+                estimativa de custos do piloto.
               </CardDescription>
             </CardHeader>
             <CardContent>
@@ -36,7 +37,7 @@ export default function CompanyAreaPage() {
                 href="/solicitar-avaliacao"
                 className="inline-flex items-center gap-2 font-semibold text-[#18314f] underline-offset-4 hover:underline"
               >
-                Iniciar uma avaliação <ArrowRight className="size-4" />
+                Conversar sobre uma avaliação <ArrowRight className="size-4" />
               </Link>
             </CardContent>
           </Card>
@@ -51,9 +52,9 @@ export default function CompanyAreaPage() {
             </CardHeader>
             <CardContent>
               <ul className="space-y-3 text-sm leading-6 text-slate-600">
-                <li>Acompanhamento das etapas da certificação.</li>
-                <li>Organização de documentos e informações da avaliação.</li>
-                <li>Acesso a recomendações e próximos passos.</li>
+                <li>Consulta à avaliação e às práticas identificadas.</li>
+                <li>Planejamento de atividades, responsáveis, prazos e custos.</li>
+                <li>Acompanhamento da implantação e verificação dos apoios.</li>
               </ul>
             </CardContent>
           </Card>

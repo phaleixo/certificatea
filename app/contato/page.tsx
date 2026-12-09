@@ -12,8 +12,8 @@ export default function ContactPage() {
   return (
     <ContentPage
       kicker="Contato"
-      title="Vamos conversar sobre neuroinclusão?"
-      description="Se sua organização quer conhecer a certificação, entender os critérios ou iniciar uma avaliação, comece por aqui."
+      title="Vamos conversar sobre inclusão de pessoas autistas no trabalho?"
+      description="Empresas, instituições e consultorias de gestão podem conversar com a equipe sobre a proposta de avaliação, os critérios e uma possível colaboração."
     >
       <section className="px-5 py-14 sm:py-20">
         <Card className="mx-auto max-w-2xl border-slate-200 shadow-none">
@@ -22,14 +22,14 @@ export default function ContactPage() {
               <ClipboardCheck className="size-5" aria-hidden="true" />
             </div>
             <CardTitle className="text-2xl text-[#10263e]">
-              Fale com a equipe sobre uma avaliação
+              Converse sobre uma avaliação
             </CardTitle>
           </CardHeader>
           <CardContent>
             <p className="leading-7 text-slate-600">
-              A solicitação de avaliação apresenta as etapas iniciais e as
-              informações que ajudam a preparar sua organização para o
-              diagnóstico.
+              O primeiro contato ajuda a entender as ações de diversidade e
+              inclusão já realizadas e os objetivos da organização. Depois, a
+              equipe pode apresentar a proposta e discutir um plano de trabalho.
             </p>
             <Link
               href="/solicitar-avaliacao"

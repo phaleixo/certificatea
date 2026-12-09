@@ -11,4 +11,7 @@ export const headerStyles = {
   login: "hidden rounded-full border-slate-300 md:inline-flex",
   cta: "hidden rounded-full bg-[#18314f] px-5 text-white hover:bg-[#244866] sm:inline-flex",
   menu: "lg:hidden",
+  mobileNav: "border-t border-slate-200/80 bg-white px-5 py-3 lg:hidden",
+  mobileNavLink: "block border-b border-slate-100 py-3 text-sm font-semibold text-slate-700 last:border-0",
+  mobileCta: "mt-3 block rounded-full bg-[#18314f] px-5 py-3 text-center text-sm font-semibold text-white",
 };
