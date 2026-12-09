@@ -129,3 +129,104 @@
     scroll-behavior: smooth;
   }
 }
+
+body[data-high-contrast="true"] {
+  color: #fff !important;
+  background-color: #000 !important;
+}
+
+body[data-high-contrast="true"] * {
+  color: #fff !important;
+  border-color: #fff !important;
+  box-shadow: none !important;
+}
+
+body[data-high-contrast="true"] :is(header, main, footer, section, article),
+body[data-high-contrast="true"] [data-slot="card"],
+body[data-high-contrast="true"] [class*="bg-white"],
+body[data-high-contrast="true"] [class*="bg-[#fbfcfa]"],
+body[data-high-contrast="true"] [class*="bg-[#f7f9f8]"],
+body[data-high-contrast="true"] [class*="bg-[#f6f8f3]"],
+body[data-high-contrast="true"] [class*="bg-[#eef2df]"],
+body[data-high-contrast="true"] [class*="bg-[#edf38b]"] {
+  background-color: #000 !important;
+}
+
+body[data-high-contrast="true"] [class*="bg-[#e7f05e]"],
+body[data-high-contrast="true"] [class*="bg-[#f1f8a2]"] {
+  background-color: #ff0 !important;
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] [class*="bg-[#e7f05e]"] *,
+body[data-high-contrast="true"] [class*="bg-[#f1f8a2]"] * {
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] a {
+  color: #ff0 !important;
+  text-decoration: underline !important;
+}
+
+body[data-high-contrast="true"] a[class*="bg-"] {
+  background-color: #ff0 !important;
+  color: #000 !important;
+  text-decoration: none !important;
+}
+
+body[data-high-contrast="true"] a[class*="bg-"] * {
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] a[class*="bg-"] svg,
+body[data-high-contrast="true"] button:not([aria-pressed]) svg {
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] button {
+  border: 2px solid #fff !important;
+  background-color: #ff0 !important;
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] button.accessibility-control {
+  background-color: #ff0 !important;
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] button.accessibility-control svg {
+  color: #000 !important;
+  stroke: #000 !important;
+}
+
+body[data-high-contrast="true"] button.accessibility-control svg * {
+  color: #000 !important;
+  stroke: #000 !important;
+}
+
+body[data-high-contrast="true"] :focus-visible {
+  outline: 3px solid #0ff !important;
+  outline-offset: 3px !important;
+}
+
+body[data-high-contrast="true"] button[aria-pressed="true"] {
+  outline: 3px solid #0ff !important;
+  outline-offset: 2px !important;
+}
+
+body[data-high-contrast="true"] button[aria-pressed="false"] {
+  outline: 2px solid #fff !important;
+  outline-offset: 2px !important;
+}
+
+body[data-high-contrast="true"] button[aria-pressed="true"] svg {
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] button[aria-pressed="false"] svg {
+  color: #000 !important;
+}
+
+body[data-high-contrast="true"] .brandMark svg {
+  color: #000 !important;
+}

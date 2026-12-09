@@ -6,7 +6,7 @@ export const heroStyles = {
   copy: "max-w-[650px]",
   eyebrow: "mb-6 flex w-fit items-center gap-2 rounded-full border border-slate-200 bg-white px-3 py-1.5 text-xs font-bold uppercase tracking-[0.12em] text-slate-600",
   eyebrowDot: "size-2 rounded-full bg-[#e0ed52]",
-  title: "text-[44px] leading-[1.05] font-semibold tracking-[-0.045em] text-[#18314f] [&>span]:text-[#71811a] sm:text-[58px] lg:text-[68px]",
+  title: "text-[2.75rem] leading-[1.05] font-semibold tracking-[-0.045em] text-[#18314f] [&>span]:text-[#71811a] sm:text-[3.625rem] lg:text-[4.25rem]",
   description: "mt-6 max-w-[590px] text-lg leading-8 text-slate-600",
   actions: "mt-8 flex flex-wrap gap-3",
   primary: "h-12 rounded-full bg-[#18314f] px-6 text-white hover:bg-[#244866]",
@@ -18,7 +18,7 @@ export const heroStyles = {
   sealTop: "text-sm font-bold uppercase tracking-[0.28em] text-[#e7f05e]",
   sealRing: "flex size-[260px] items-center justify-center rounded-full border border-[#dfe8ef]/50",
   sealInner: "flex size-[238px] flex-col items-center justify-center rounded-full border-2 border-[#e7f05e] text-white",
-  infinity: "mb-1 text-[82px] leading-[.8] text-[#e7f05e]",
-  sealFoot: "text-[9px] font-bold tracking-[0.22em] text-slate-300",
+  infinity: "mb-1 text-[5.125rem] leading-[.8] text-[#e7f05e]",
+  sealFoot: "text-[0.5625rem] font-bold tracking-[0.22em] text-slate-300",
   checkCard: "absolute bottom-10 left-[-5px] z-20 flex items-center gap-3 rounded-2xl border border-white bg-white p-4 text-[#18314f] shadow-xl",
 };

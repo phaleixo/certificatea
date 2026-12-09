@@ -24,7 +24,7 @@ export function ContentPage({
     <>
       {/* Mantém cabeçalho, introdução e rodapé consistentes entre as páginas internas. */}
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1} className="scroll-mt-32">
         <section className="bg-[#f7f9f8] px-5 py-16 sm:py-20">
           <div className={`mx-auto max-w-[1180px] ${visual ? "grid items-center gap-10 lg:grid-cols-[1.05fr_.95fr]" : ""}`}>
             <div>

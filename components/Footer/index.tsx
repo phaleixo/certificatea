@@ -1,4 +1,4 @@
-import { Award, ArrowRight, Globe, Mail } from "lucide-react";
+import { Accessibility, Award, ArrowRight, Globe, Mail } from "lucide-react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { footerStyles as s } from "./style";
@@ -17,6 +17,17 @@ export function Footer() {
         <div className={s.brand}>
           <div className={s.brandName}><Award className="size-5" /><strong>CertificaTEA</strong></div>
           <p>Avaliação de práticas e apoios para a inclusão de profissionais autistas no trabalho.</p>
+          <div
+            role="note"
+            aria-label="Compromisso com acessibilidade e inclusão"
+            className="mt-5 inline-flex items-center gap-3 px-1 py-2"
+          >
+            <Accessibility className="size-8 shrink-0 text-[#e7f05e]" aria-hidden="true" />
+            <span className="flex flex-col gap-1">
+              <strong className="text-sm text-white">Compromisso com acessibilidade</strong>
+              <span className="text-xs leading-5 text-slate-300">Nosso compromisso: uma plataforma acessível a todos.</span>
+            </span>
+          </div>
         </div>
         <div className={s.links}>
           <div><b>Avaliação</b><Link href="/criterios">Critérios</Link><Link href="/processo">Como funciona</Link><Link href="/empresas">Perfis de empresas</Link></div>

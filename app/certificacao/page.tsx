@@ -10,7 +10,7 @@ export default function CertificationPage() {
   return (
     <>
       <Header />
-      <main>
+      <main id="main-content" tabIndex={-1} className="scroll-mt-32">
         <Hero />
         <Criteria />
         <Certification />
