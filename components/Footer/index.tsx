@@ -27,7 +27,7 @@ export function Footer() {
           <Link href="/contato" aria-label="Contato"><Mail /></Link>
         </div>
       </div>
-      <div className={s.bottom}><span>© 2026 CertificaTEA. Todos os direitos reservados.</span><span>Privacidade · Termos</span></div>
+      <div className={s.bottom}><span>© 2026 CertificaTEA. Todos os direitos reservados.</span><Link href="/privacidade">Política de Privacidade</Link></div>
     </footer>
   );
 }

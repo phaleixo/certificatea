@@ -13,7 +13,7 @@ export function Hero() {
           <div className={s.eyebrow}><span className={s.eyebrowDot} /> Inclusão de pessoas autistas no trabalho</div>
           <h1 className={s.title}>Encontre condições de trabalho <span>que apoiam seus talentos.</span></h1>
           <p className={s.description}>
-            O CertificaTEA propõe avaliar empresas e mostrar os apoios disponíveis na seleção, no dia a dia e no desenvolvimento profissional. Assim, cada pessoa pode comparar ambientes de trabalho de acordo com suas necessidades.
+            O selo CertificaTEA valoriza empresas que oferecem apoio a profissionais autistas. Para as organizações, fortalece a atração e a permanência de talentos; para os profissionais, torna mais fácil comparar condições na seleção, no dia a dia e na carreira. Equipes diversas ampliam perspectivas, podem favorecer a produtividade e gerar mais valor para a sociedade.
           </p>
           <div className={s.actions}>
             <Button nativeButton={false} size="lg" className={s.primary} render={<Link href="/empresas" />}>Conhecer os perfis <ArrowRight /></Button>

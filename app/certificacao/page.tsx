@@ -13,7 +13,7 @@ export default function CertificationPage() {
       visual={
         <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
           <Image
-            src="/inclusion-team.jpg"
+            src="/inclusion.jpg"
             alt="Equipe colaborando em torno de uma mesa de trabalho."
             fill
             priority
