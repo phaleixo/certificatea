@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="630" viewBox="0 0 840 630" fill="none">
+  <rect width="840" height="630" fill="#E9EFE8"/>
+  <circle cx="744" cy="112" r="118" fill="#D9E4D7"/>
+  <circle cx="93" cy="562" r="132" fill="#D8E2D6"/>
+  <rect x="57" y="50" width="726" height="530" rx="34" fill="#F8FAF6"/>
+  <text x="104" y="124" fill="#18314F" font-family="Arial, sans-serif" font-size="30" font-weight="700">Vamos planejar juntos</text>
+  <text x="104" y="157" fill="#52616E" font-family="Arial, sans-serif" font-size="17">Uma avaliação ajustada à realidade da organização</text>
+  <path d="M245 334H305M405 334H465M565 334H625" stroke="#A5B47A" stroke-width="5" stroke-linecap="round"/>
+  <path d="M293 326L305 334L293 342M453 326L465 334L453 342M613 326L625 334L613 342" stroke="#71811A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="89" y="215" width="156" height="260" rx="22" fill="#F0F4E9"/>
+  <circle cx="167" cy="294" r="43" fill="#E2EBA7"/>
+  <path d="M147 277C147 272.582 150.582 269 155 269H179C183.418 269 187 272.582 187 277V294C187 298.418 183.418 302 179 302H168L156 310V302H155C150.582 302 147 298.418 147 294V277Z" stroke="#18314F" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M157 284H177M157 291H170" stroke="#18314F" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="167" y="376" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="18" font-weight="700">Conversar</text>
+  <text x="167" y="407" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">Ouvir objetivos</text>
+  <text x="167" y="426" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">e práticas</text>
+  <rect x="249" y="215" width="156" height="260" rx="22" fill="#EDF3F5"/>
+  <circle cx="327" cy="294" r="43" fill="#D7E8EE"/>
+  <rect x="307" y="272" width="40" height="44" rx="5" stroke="#18314F" stroke-width="3.5"/>
+  <path d="M316 283H338M316 292H338M316 301H330" stroke="#18314F" stroke-width="3.5" stroke-linecap="round"/>
+  <text x="327" y="376" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="18" font-weight="700">Organizar</text>
+  <text x="327" y="407" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">Mapear ações</text>
+  <text x="327" y="426" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">e apoios</text>
+  <rect x="409" y="215" width="156" height="260" rx="22" fill="#F8F0E6"/>
+  <circle cx="487" cy="294" r="43" fill="#F3DFBF"/>
+  <path d="M466 302V290L479 277L490 286L510 263M499 263H510V274" stroke="#18314F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="487" y="376" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="18" font-weight="700">Planejar</text>
+  <text x="487" y="407" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">Definir etapas</text>
+  <text x="487" y="426" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">e expectativas</text>
+  <rect x="569" y="215" width="178" height="260" rx="22" fill="#F0F1E9"/>
+  <circle cx="658" cy="294" r="43" fill="#DFE6C7"/>
+  <circle cx="658" cy="294" r="22" stroke="#18314F" stroke-width="3.5"/>
+  <path d="M647 294L654 301L669 285" stroke="#18314F" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="658" y="376" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="18" font-weight="700">Avaliar</text>
+  <text x="658" y="407" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">Adaptar o projeto</text>
+  <text x="658" y="426" text-anchor="middle" fill="#52616E" font-family="Arial, sans-serif" font-size="13">à realidade</text>
+</svg>
