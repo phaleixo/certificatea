@@ -1,6 +1,7 @@
 "use client";
 
-import { Award, Menu, X } from "lucide-react";
+import Image from "next/image";
+import { Menu, X } from "lucide-react";
 import Link from "next/link";
 import { useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
@@ -26,7 +27,7 @@ export function Header() {
     () => false,
   );
 
-  function setTextSize(scale: 50 | 100 | 200) {
+  function setTextSize(scale: 80 | 100 | 130) {
     const root = document.documentElement;
     root.dataset.textScale = String(scale);
     root.style.fontSize = `${scale}%`;
@@ -55,7 +56,7 @@ export function Header() {
       <header className={s.header}>
         <div className={s.container}>
           <Link href="/" className={s.brand} aria-label="CertificaTEA - página inicial" onClick={() => setIsMenuOpen(false)}>
-            <span className={s.brandMark}><Award className="size-5" /></span>
+            <span className={s.brandMark}><Image src="/logo.svg" alt="" width={20} height={20} /></span>
             <span>
               <strong className={s.brandName}>CertificaTEA</strong>
               <small className={s.brandTag}>Inclusão no trabalho</small>

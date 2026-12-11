@@ -7,7 +7,7 @@ const buttonStyles =
 
 type AccessibilityToolsProps = {
   highContrast: boolean;
-  onTextSizeChange: (scale: 50 | 100 | 200) => void;
+  onTextSizeChange: (scale: 80 | 100 | 130) => void;
   onRestoreDefaults: () => void;
   onContrastToggle: () => void;
 };
@@ -28,7 +28,7 @@ export function AccessibilityTools({
         type="button"
         className={buttonStyles}
         aria-label="Definir texto para metade do tamanho padrão"
-        onClick={() => onTextSizeChange(50)}
+        onClick={() => onTextSizeChange(80)}
       >
         A−
       </button>
@@ -36,7 +36,7 @@ export function AccessibilityTools({
         type="button"
         className={buttonStyles}
         aria-label="Definir texto para o dobro do tamanho padrão"
-        onClick={() => onTextSizeChange(200)}
+        onClick={() => onTextSizeChange(130)}
       >
         A+
       </button>

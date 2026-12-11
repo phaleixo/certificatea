@@ -1,5 +1,6 @@
 import { Certification } from "@/components/Certification";
 import { ContentPage } from "@/components/ContentPage";
+import { MABInsights } from "@/components/MABInsights";
 import { Process } from "@/components/Process";
 import Image from "next/image";
 
@@ -29,6 +30,7 @@ export default function Home() {
       }
     >
       <Certification />
+      <MABInsights />
       <Process />
     </ContentPage>
   );

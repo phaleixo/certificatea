@@ -1,5 +1,12 @@
+import Image from "next/image";
 import { Quote } from "lucide-react";
 import { resultsStyles as s } from "./style";
+
+const stages = [
+  { icon: "/fase1.svg", label: "seleção" },
+  { icon: "/fase2.svg", label: "dia a dia" },
+  { icon: "/fase3.svg", label: "desenvolvimento" },
+];
 
 const profileDetails = [
   { quote: "O perfil poderá informar quais ajustes estão disponíveis durante entrevistas e outras etapas de seleção.", name: "Seleção", role: "Apoios antes da contratação" },
@@ -12,9 +19,12 @@ export function Results() {
     <section id="empresas" className={s.section}>
       <div className={s.container}>
         <div className={s.stats}>
-          <div><strong>01</strong><span>seleção</span></div>
-          <div><strong>02</strong><span>dia a dia</span></div>
-          <div><strong>03</strong><span>desenvolvimento</span></div>
+          {stages.map((stage) => (
+            <div key={stage.label}>
+              <Image src={stage.icon} alt="" width={36} height={36} />
+              <span>{stage.label}</span>
+            </div>
+          ))}
         </div>
         <div className={s.heading}>
           <p className={s.kicker}>Perfis de empresas</p>

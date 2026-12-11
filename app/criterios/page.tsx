@@ -12,8 +12,8 @@ export default function CriteriaPage() {
       visual={
         <div className="relative aspect-[4/3] overflow-hidden rounded-[24px]">
           <Image
-            src="/criterios-trajetoria.svg"
-            alt="Ilustração da jornada de trabalho, da seleção ao crescimento profissional."
+            src="/criterios-avaliacao.svg"
+            alt="Ilustração de práticas de seleção acessível, apoios no trabalho e desenvolvimento profissional."
             fill
             priority
             sizes="(min-width: 1024px) 45vw, 100vw"

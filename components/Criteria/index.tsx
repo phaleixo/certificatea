@@ -1,5 +1,6 @@
 import { Accessibility, BriefcaseBusiness, HeartHandshake, Users } from "lucide-react";
 import Link from "next/link";
+import Image from "next/image";
 import { criteriaStyles as s } from "./style";
 
 const criteria = [
@@ -17,8 +18,17 @@ export function Criteria() {
           <div>
             <p className={s.kicker}>O que avaliamos</p>
             <h2 className={s.title}>Condições de trabalho que podem ser comparadas</h2>
+            <p className={s.intro}>A avaliação pretende mostrar como as práticas de inclusão chegam ao cotidiano, da seleção à permanência e ao desenvolvimento profissional.</p>
           </div>
-          <p className={s.intro}>A avaliação pretende mostrar como as práticas de inclusão chegam ao cotidiano, da seleção à permanência e ao desenvolvimento profissional.</p>
+          <div className={s.visual}>
+            <Image
+              src="/criterios-trajetoria.svg"
+              alt="Ilustração da jornada de trabalho, da seleção ao crescimento profissional."
+              fill
+              sizes="(min-width: 1024px) 45vw, 100vw"
+              className="object-cover"
+            />
+          </div>
         </div>
         <div className={s.grid}>
           {criteria.map(({ icon: Icon, title, text }) => (

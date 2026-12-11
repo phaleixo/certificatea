@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="440" viewBox="0 0 720 440" fill="none">
+  <rect width="720" height="440" rx="24" fill="#F7F9F8"/>
+  <rect x="20" y="20" width="680" height="400" rx="20" fill="#FFFFFF" stroke="#E2E8E4"/>
+  <text x="52" y="64" fill="#18314F" font-family="Arial, sans-serif" font-size="24" font-weight="700">Situação profissional de adultos</text>
+  <text x="52" y="91" fill="#64748B" font-family="Arial, sans-serif" font-size="15">Respondentes com 18 anos ou mais</text>
+  <rect x="514" y="42" width="154" height="34" rx="17" fill="#E9EFE8"/>
+  <text x="591" y="64" text-anchor="middle" fill="#18314F" font-family="Arial, sans-serif" font-size="13" font-weight="700">6.606 respondentes</text>
+
+  <text x="60" y="147" fill="#18314F" font-family="Arial, sans-serif" font-size="15" font-weight="700">Desempregado / sem renda</text>
+  <rect x="294" y="126" width="318" height="32" rx="8" fill="#E7F05E"/>
+  <text x="592" y="148" text-anchor="end" fill="#18314F" font-family="Arial, sans-serif" font-size="15" font-weight="700">30%</text>
+
+  <text x="60" y="205" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Servidor público</text>
+  <rect x="294" y="184" width="225" height="32" rx="8" fill="#18314F"/>
+  <text x="506" y="206" text-anchor="end" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">21,2%</text>
+
+  <text x="60" y="263" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Carteira assinada (CLT)</text>
+  <rect x="294" y="242" width="212" height="32" rx="8" fill="#18314F"/>
+  <text x="493" y="264" text-anchor="end" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="14" font-weight="700">20%</text>
+
+  <text x="60" y="321" fill="#52616E" font-family="Arial, sans-serif" font-size="15">Autônomo</text>
+  <rect x="294" y="300" width="86" height="32" rx="8" fill="#71811A"/>
+  <text x="368" y="322" text-anchor="end" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="13" font-weight="700">8,1%</text>
+
+  <path d="M52 353H668" stroke="#E2E8E4"/>
+  <text x="52" y="381" fill="#52616E" font-family="Arial, sans-serif" font-size="12">Fonte: Pesquisa Mapa Autismo Brasil (MAB), 2025/2026.</text>
+</svg>

@@ -1,12 +1,12 @@
-import { Check, ShieldCheck } from "lucide-react";
+import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { certificationStyles as s } from "./style";
 
 const dimensions = [
-  { level: "Seleção", points: "Etapa 1", text: "Ajustes e comunicação no processo seletivo" },
-  { level: "Cotidiano", points: "Etapa 2", text: "Apoios e adaptações no trabalho" },
-  { level: "Carreira", points: "Etapa 3", text: "Permanência e desenvolvimento profissional" },
+  { level: "Seleção", points: "Etapa 1", text: "Ajustes e comunicação no processo seletivo", icon: "/fase1.svg" },
+  { level: "Cotidiano", points: "Etapa 2", text: "Apoios e adaptações no trabalho", icon: "/fase2.svg" },
+  { level: "Carreira", points: "Etapa 3", text: "Permanência e desenvolvimento profissional", icon: "/fase3.svg" },
 ];
 
 export function Certification() {
@@ -15,10 +15,14 @@ export function Certification() {
       <div className={s.container}>
         <div className={s.visual}>
           <div className={s.imagePanel}>
-            <div className={s.peopleShape}>
-              <span /><span /><span /><span />
-            </div>
-            <div className={s.floatBadge}><ShieldCheck className="size-6" /><span className="flex flex-col gap-1"><b>Selo CertificaTEA</b><small>Da seleção ao plano de carreira</small></span></div>
+            <Image
+              src="/selo.svg"
+              alt="Ilustração do Selo CertificaTEA: da seleção ao plano de carreira."
+              width={530}
+              height={500}
+              sizes="(min-width: 1024px) 50vw, 100vw"
+              className="block h-auto w-full"
+            />
           </div>
         </div>
         <div className={s.copy}>
@@ -28,7 +32,7 @@ export function Certification() {
           <div className={s.levels}>
             {dimensions.map((item) => (
               <div key={item.level} className={s.level}>
-                <span className={s.check}><Check className="size-3.5" /></span>
+                <span className={s.stageIcon}><Image src={item.icon} alt="" width={18} height={18} /></span>
                 <div className="flex flex-col gap-1"><strong>{item.level}</strong><small>{item.points}</small></div>
                 <p className="col-start-2 mt-2 sm:col-start-3 sm:mt-0 sm:pl-3">{item.text}</p>
               </div>
