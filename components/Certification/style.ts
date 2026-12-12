@@ -8,7 +8,7 @@ export const certificationStyles = {
   title: "max-w-[560px] text-4xl leading-tight font-semibold tracking-[-0.035em] sm:text-[3rem]",
   description: "mt-5 max-w-[580px] leading-7 text-slate-300",
   levels: "my-8 grid gap-2",
-  level: "grid grid-cols-[32px_1fr] items-center gap-3 border-b border-white/10 py-3 sm:grid-cols-[32px_110px_1fr]",
-  stageIcon: "flex size-7 items-center justify-center rounded-full bg-[#e7f05e]",
+  level: "grid grid-cols-[64px_1fr] items-center gap-3 border-b border-white/10 py-3 sm:grid-cols-[64px_110px_1fr]",
+  stageIcon: "flex size-16 items-center justify-center",
   button: "h-11 rounded-full bg-[#e7f05e] px-6 text-[#18314f] hover:bg-[#f1f8a2]",
 };

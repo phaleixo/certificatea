@@ -47,7 +47,7 @@ export function MABInsights() {
             </h3>
             <p className="mt-3 leading-7 text-slate-600">
               72,1% dos respondentes tinham até 17 anos. Nos próximos anos,
-              parte dessa geração poderá buscar espaço no mercado de trabalho.
+              parte dessa geração começará a buscar espaço no mercado de trabalho.
               Preparar processos, lideranças e apoios desde já ajuda as
               empresas a recebê-la.
             </p>

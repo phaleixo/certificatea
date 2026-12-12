@@ -3,9 +3,9 @@ import { Quote } from "lucide-react";
 import { resultsStyles as s } from "./style";
 
 const stages = [
-  { icon: "/fase1.svg", label: "seleção" },
-  { icon: "/fase2.svg", label: "dia a dia" },
-  { icon: "/fase3.svg", label: "desenvolvimento" },
+  { icon: "/fase1.svg", level: "Bronze", label: "seleção" },
+  { icon: "/fase2.svg", level: "Prata", label: "dia a dia" },
+  { icon: "/fase3.svg", level: "Ouro", label: "desenvolvimento" },
 ];
 
 const profileDetails = [
@@ -21,8 +21,9 @@ export function Results() {
         <div className={s.stats}>
           {stages.map((stage) => (
             <div key={stage.label}>
-              <Image src={stage.icon} alt="" width={36} height={36} />
-              <span>{stage.label}</span>
+              <Image src={stage.icon} alt={`Ícone ${stage.label}`} width={108} height={108} />
+              <strong className={s.level}>{stage.level}</strong>
+              <span className={s.label}>{stage.label}</span>
             </div>
           ))}
         </div>

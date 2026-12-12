@@ -32,7 +32,7 @@ export function Certification() {
           <div className={s.levels}>
             {dimensions.map((item) => (
               <div key={item.level} className={s.level}>
-                <span className={s.stageIcon}><Image src={item.icon} alt="" width={18} height={18} /></span>
+                <span className={s.stageIcon}><Image src={item.icon} alt="" width={64} height={64} /></span>
                 <div className="flex flex-col gap-1"><strong>{item.level}</strong><small>{item.points}</small></div>
                 <p className="col-start-2 mt-2 sm:col-start-3 sm:mt-0 sm:pl-3">{item.text}</p>
               </div>
