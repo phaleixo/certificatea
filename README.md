@@ -1,124 +1,126 @@
 # CertificaTEA
 
-Plataforma institucional da CertificaTEA, uma experiência web para apresentar a
-certificação de ambientes de trabalho neuroinclusivos. O site reúne informações
-sobre a certificação, critérios, metodologia, etapas de avaliação e empresas.
+Plataforma web institucional do **CertificaTEA**, projeto dedicado à inclusão de pessoas autistas no trabalho. O site apresenta a proposta do selo, os critérios e a metodologia de avaliação, o processo de acompanhamento das adaptações e a visão de perfis comparáveis de empresas na seleção, no cotidiano de trabalho e no desenvolvimento profissional.
+
+## Visão geral
+
+O conteúdo atual é informativo e institucional, estruturado para apresentar a proposta do CertificaTEA a organizações e profissionais:
+
+- **Avaliação e selo**: apresenta as três etapas avaliadas (Seleção, Cotidiano e Carreira) e os critérios considerados no ambiente de trabalho.
+- **Dados de contexto**: destaca indicadores do Mapa Autismo Brasil (MAB) sobre empregabilidade adulta e faixas etárias.
+- **Acessibilidade na interface**: inclui link para ir direto ao conteúdo principal (`#main-content`), controles de tamanho de texto (`80%`, `100%`, `130%`) e modo de alto contraste aplicado via `document.body` (`data-high-contrast="true"`), além de aviso de cookies armazenado em `localStorage`.
+- **Estado atual da plataforma**: não há autenticação, formulários de envio, API ou banco de dados; a área da empresa e os perfis públicos de organizações encontram-se em fase de planejamento.
 
 ## Requisitos
 
+### Com Dev Container (recomendado)
+
 - Visual Studio Code com a extensão **Dev Containers**.
 - Docker Desktop ou Podman.
-- O container do projeto usa a imagem
-  `mcr.microsoft.com/devcontainers/typescript-node:5-26-trixie`.
+- O ambiente do repositório utiliza a imagem `mcr.microsoft.com/devcontainers/typescript-node:5-26-trixie` (configurada em `.devcontainer/devcontainer.json`).
 
-## Começar a desenvolver com Dev Container
+### Execução local direta (alternativa)
+
+- Node.js e `npm`.
+
+## Como executar
+
+### Usando Dev Container
 
 1. Abra a pasta do repositório no VS Code.
-2. Abra a paleta de comandos (`Ctrl+Shift+P` / `Cmd+Shift+P`) e execute
-   **Dev Containers: Reopen in Container**.
-3. Quando o container estiver pronto, abra um terminal integrado e instale as
-   dependências:
+2. Abra a paleta de comandos (`Ctrl+Shift+P` / `Cmd+Shift+P`) e execute **Dev Containers: Reopen in Container**.
+3. No terminal integrado, instale as dependências exatamente como registradas em `package-lock.json`:
 
    ```bash
    npm ci
    ```
 
-   O `npm ci` instala as versões registradas em `package-lock.json`. Execute-o
-   novamente se as dependências do projeto forem alteradas.
-4. Inicie o servidor de desenvolvimento:
+4. Inicie o servidor de desenvolvimento expondo o host para encaminhamento de portas:
 
    ```bash
    npm run dev -- --hostname 0.0.0.0
    ```
 
-5. Abra a aba **Ports** do VS Code e acesse a porta `3000` encaminhada. O Next.js
-   também pode apresentar uma notificação para abrir essa porta no navegador.
+5. Acesse a porta `3000` pela aba **Ports** do VS Code (ou pelo endereço local exibido no terminal).
 
-Para encerrar o servidor, use `Ctrl+C` no terminal em que `npm run dev` está
-executando.
+### Sem Dev Container
 
+```bash
+npm ci
+npm run dev
+```
+
+Acesse `http://localhost:3000` no navegador. Para encerrar o servidor, pressione `Ctrl+C`.
 
 ## Comandos disponíveis
 
 | Comando | Descrição |
 | --- | --- |
-| `npm run dev` | Inicia o servidor de desenvolvimento do Next.js. |
-| `npm run lint` | Executa o ESLint no projeto. |
-| `npm run build` | Compila a aplicação e verifica os tipos TypeScript. |
-| `npm start` | Inicia a aplicação já compilada localmente. |
+| `npm run dev` | Inicia o servidor de desenvolvimento do Next.js (`next dev`). |
+| `npm run lint` | Executa o ESLint com as regras do Next.js e TypeScript (`eslint`). |
+| `npm run build` | Compila a aplicação para produção e valida a tipagem TypeScript (`next build`). |
+| `npm start` | Inicia o servidor de produção a partir do build gerado (`next start`). |
 
-Durante o desenvolvimento, use `npm run dev`; as alterações em páginas e
-componentes são atualizadas pelo Next.js.
+## Arquitetura e tecnologias
 
-## Engenharia da aplicação
+### Stack principal
 
-### Tecnologias
+- **Next.js 16** (`16.4.6`) com App Router, `cacheComponents`, `partialPrefetching` e Turbopack (`next.config.ts`).
+- **React 19** (`19.3.0`) e **TypeScript** em modo estrito (`tsconfig.json`).
+- **Tailwind CSS 4** (`tailwindcss` e `@tailwindcss/turbopack`), com tema, tokens e regras de alto contraste em `app/globals.css`.
+- **shadcn/ui** (`style: "base-vega"` em `components.json`) apoiado em **Base UI** (`@base-ui/react`) e `tw-animate-css`.
+- **Lucide React** para ícones e `next/font/google` (`Inter`, `Geist`, `Geist_Mono`) em `app/layout.tsx`.
 
-- **Next.js 16** com App Router e componentes React.
-- **React 19** e **TypeScript** em modo estrito.
-- **Tailwind CSS 4** para estilos utilitários, com tokens e estilos globais em
-  `app/globals.css`.
-- Componentes de interface inspirados no **shadcn/ui**, usando Base UI para
-  botões e componentes locais reutilizáveis.
-- **Lucide React** para ícones.
-
-### Organização do código
+### Estrutura de diretórios
 
 ```text
 app/
-  page.tsx                 Página inicial
-  layout.tsx               Layout raiz, fontes e metadados
-  globals.css              Estilos globais e tema Tailwind
-  */page.tsx               Páginas institucionais e da certificação
+  layout.tsx               Layout raiz, fontes, metadados (pt-BR) e CookieNotice
+  globals.css              Tokens Tailwind, estilos base e modo de alto contraste
+  page.tsx                 Página inicial (ContentPage, Certification, MABInsights, Process)
+  */page.tsx               Rotas institucionais e informativas
 components/
-  Header/                  Cabeçalho e navegação
-  Hero/                    Apresentação principal da página inicial
-  Criteria/                Critérios resumidos da certificação
-  Certification/           Selo e níveis de certificação
-  Process/                 Etapas de avaliação
-  Results/                 Indicadores e depoimentos
-  Footer/                  Chamada final e links institucionais
-  ContentPage/             Estrutura compartilhada das páginas internas
-  ui/                      Primitivos reutilizáveis de interface
+  Header/                  Cabeçalho, navegação desktop/mobile e skip link
+  AccessibilityTools/      Controles de tamanho de texto e alto contraste
+  ContentPage/             Estrutura compartilhada para páginas internas e página inicial
+  Hero/                    Seção de destaque usada na página /certificacao
+  Criteria/                Critérios de avaliação (seleção, dia a dia, liderança, carreira)
+  Certification/           Apresentação do selo e etapas avaliadas
+  MABInsights/             Gráficos e dados do Mapa Autismo Brasil
+  Process/                 Etapas do diagnóstico (levantamento, escuta, plano e verificação)
+  Results/                 Estágios (Bronze, Prata, Ouro) e detalhes dos perfis de empresas
+  Footer/                  Chamada para avaliação, compromisso de acessibilidade e links
+  CookieNotice/            Aviso de consentimento de cookies salvo em localStorage
+  ui/                      Componentes base reutilizáveis (button, card)
 lib/
-  utils.ts                 Utilitários compartilhados
+  utils.ts                 Utilitário `cn` para composição de classes
+public/                    Ilustrações SVG, gráficos MAB, logo e imagem principal
 ```
 
-O roteamento usa o App Router: cada diretório dentro de `app/` que contém um
-`page.tsx` define uma rota. A página inicial compõe as seções de marketing; as
-páginas internas reutilizam essas seções e o componente `ContentPage` para
-manter cabeçalho, introdução e rodapé consistentes.
+Os componentes de seção ficam organizados por domínio em `components/` e frequentemente separam suas classes utilitárias em arquivos `style.ts`. O alias `@/` aponta para a raiz do projeto, conforme definido em `tsconfig.json`.
 
-O alias `@/` aponta para a raiz do projeto, conforme `tsconfig.json`. Os
-componentes de cada seção ficam organizados por responsabilidade e podem ter
-seu próprio `style.ts` para agrupar as classes Tailwind.
-
-### Páginas disponíveis
+### Rotas disponíveis
 
 | Rota | Conteúdo |
 | --- | --- |
-| `/` | Página inicial e visão geral da plataforma. |
-| `/certificacao` | Selo, níveis e etapas da certificação. |
-| `/criterios` | Dimensões consideradas na avaliação. |
-| `/processo` | Etapas do diagnóstico e acompanhamento. |
-| `/empresas` | Indicadores e depoimentos apresentados no site. |
-| `/area-empresa` | Informações sobre o portal da empresa. |
-| `/solicitar-avaliacao` | Orientações para iniciar uma avaliação. |
-| `/sobre` | Apresentação e compromissos da CertificaTEA. |
-| `/metodologia` | Princípios da metodologia de avaliação. |
-| `/contato` | Orientação para iniciar o contato sobre uma avaliação. |
-
-As páginas atuais são institucionais e focadas em conteúdo. Não há integração
-com autenticação, envio de solicitações, API ou banco de dados; a área da empresa
-informa que o portal está em preparação.
+| `/` | Página inicial com apresentação do selo CertificaTEA, dados do MAB e etapas do processo. |
+| `/certificacao` | Visão completa com `Hero`, critérios, selo, processo e perfis comparativos. |
+| `/criterios` | Dimensões avaliadas na seleção, no cotidiano, na liderança e no desenvolvimento. |
+| `/processo` | Fluxo colaborativo da avaliação: levantamento, escuta e análise, plano de ação e verificação. |
+| `/empresas` | Proposta de perfis públicos das organizações e níveis/estágios (Bronze, Prata, Ouro). |
+| `/area-empresa` | Informações sobre o portal da empresa (em preparação). |
+| `/solicitar-avaliacao` | Passo a passo para conversar com a equipe e planejar uma avaliação. |
+| `/sobre` | Propósito e compromissos do CertificaTEA (escuta, prática e evolução). |
+| `/metodologia` | Princípios da avaliação baseada em evidências, acessibilidade ampla e experiência das equipes. |
+| `/contato` | Orientação para iniciar contato sobre avaliação ou parcerias. |
+| `/privacidade` | Política de Privacidade e informações de conformidade com a LGPD. |
 
 ## Convenções de desenvolvimento
 
-- Mantenha componentes visuais reutilizáveis em `components/`.
-- Para componentes de UI compartilhados, prefira os componentes existentes em
-  `components/ui/`.
-- Use o alias `@/` nos imports internos.
-- Antes de concluir alterações, execute:
+- Mantenha componentes de interface genéricos em `components/ui/` e seções de domínio em `components/<Secao>/`.
+- Use o alias `@/` para imports internos.
+- Preserve o suporte a acessibilidade nos novos componentes (semântica HTML, `aria-label`, foco visível e compatibilidade com `body[data-high-contrast="true"]`).
+- Antes de concluir qualquer alteração, valide o projeto com:
 
   ```bash
   npm run lint

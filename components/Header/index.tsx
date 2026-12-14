@@ -56,7 +56,7 @@ export function Header() {
       <header className={s.header}>
         <div className={s.container}>
           <Link href="/" className={s.brand} aria-label="CertificaTEA - página inicial" onClick={() => setIsMenuOpen(false)}>
-            <span className={s.brandMark}><Image src="/logo.svg" alt="" width={32} height={32} /></span>
+            <Image src="/logo.svg" alt="" width={44} height={42} />
             <span>
               <strong className={s.brandName}>Certifica<strong className={s.brandAccent}>TEA</strong></strong>
               <small className={s.brandTag}>Inclusão no trabalho</small>
