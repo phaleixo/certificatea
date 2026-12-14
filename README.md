@@ -104,7 +104,7 @@ seu próprio `style.ts` para agrupar as classes Tailwind.
 | `/empresas` | Indicadores e depoimentos apresentados no site. |
 | `/area-empresa` | Informações sobre o portal da empresa. |
 | `/solicitar-avaliacao` | Orientações para iniciar uma avaliação. |
-| `/sobre` | Apresentação e compromissos da NeuroCert. |
+| `/sobre` | Apresentação e compromissos da CertificaTEA. |
 | `/metodologia` | Princípios da metodologia de avaliação. |
 | `/contato` | Orientação para iniciar o contato sobre uma avaliação. |
 
