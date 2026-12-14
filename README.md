@@ -1,6 +1,6 @@
-# NeuroCert
+# CertificaTEA
 
-Plataforma institucional da NeuroCert, uma experiência web para apresentar a
+Plataforma institucional da CertificaTEA, uma experiência web para apresentar a
 certificação de ambientes de trabalho neuroinclusivos. O site reúne informações
 sobre a certificação, critérios, metodologia, etapas de avaliação e empresas.
 
